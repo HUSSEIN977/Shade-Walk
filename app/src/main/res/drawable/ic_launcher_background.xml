@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shadewalk logo background: the sunny tile with the pale sun -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Sun tile (full bleed; the launcher mask rounds the corners) -->
+    <path
+        android:fillColor="#FFF6B23C"
+        android:pathData="M0,0h200v200h-200z" />
+    <!-- Pale sun, top-right -->
+    <path
+        android:fillColor="#FFFFF3DC"
+        android:pathData="M132,48 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 Z" />
+</vector>

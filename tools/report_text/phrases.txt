@@ -1,0 +1,287 @@
+# Example report wording for each problem type. These are synthetic examples, not real student reports.
+# Add real wording from your user survey under the right heading, then run train_report_model.py again.
+[WALKWAY_SHADE_DAMAGED]
+the walkway roof is broken
+covered walkway roof has a big hole
+walkway cover fell down
+the shelter over the path is damaged
+roof panel missing on the covered walkway
+the shade over the walkway is torn
+walkway canopy is ripped
+part of the walkway roof collapsed
+the covered path roof is cracked
+shade panel came off after the storm
+the canopy above the walkway is hanging down
+broken shelter on the walking path
+the roof sheet of the walkway flew off in the wind
+damaged walkway cover, sun comes through
+walkway shade is damaged
+the walkway shelter needs repair
+bumbung laluan pejalan kaki rosak
+bumbung laluan berbumbung pecah
+bumbung koridor luar tercabut
+pelindung laluan jalan kaki rosak
+atap laluan runtuh
+some walkway roof tiles are gone
+a tree fell on the covered walkway and broke it
+metal sheet on the walkway roof is loose
+canopy broken, people walk in the sun now
+the walkway covering is destroyed
+hole in the shelter above the pedestrian path
+shelter roof snapped near the stairs
+[NO_SHADE]
+there is no shade on this path
+no roof on the walkway here
+the path is fully in the sun
+no trees along this road
+we have to walk under the sun the whole way
+this path needs a covered walkway
+no shelter between the two buildings
+please build a roof over this path
+very sunny path with nothing to cover us
+walking here is too hot because there is no shade
+the route is exposed to the sun
+no covered way to get to class
+need more trees here
+open path with no cover
+there is nowhere to hide from the sun on this road
+no shade at the bus stop
+bus stop has no roof
+tiada bumbung di laluan ini
+laluan ini tiada tempat teduh
+tak ada pokok, panas terik
+jalan ini terdedah kepada matahari
+perlu laluan berbumbung di sini
+kena jalan bawah matahari
+the pavement gets direct sunlight all afternoon
+no shaded area to walk
+please plant trees beside the walkway
+the car park walk has no shade at all
+unshaded path
+[FAN_BROKEN]
+the fan is broken
+fan is not working
+the ceiling fan is not spinning
+fan does not turn on
+ceiling fan stopped working
+the fan is very slow
+fan makes a loud noise and shakes
+one of the fans is dead
+fan switch does nothing
+the wall fan is spoiled
+the stand fan blade is broken
+fans are not moving
+all fans in the class are off and cannot be switched on
+fan keeps stopping
+the fan is wobbling and looks dangerous
+the fan regulator is broken
+kipas rosak
+kipas tak berfungsi
+kipas siling tidak berpusing
+kipas tak boleh hidup
+kipas berbunyi kuat
+kipas perlahan sangat
+suis kipas rosak
+fan rosak
+fan spoil already
+fan cannot on
+fan not spinning so the room is hot
+the exhaust fan is not running
+need someone to fix the fan
+[AIRCOND_BROKEN]
+the aircond is not working
+air conditioner is broken
+aircon is not cold
+the ac is not cooling
+ac is blowing hot air
+the air conditioning stopped working
+aircond cannot turn on
+the ac unit is dead
+aircon remote does not work and it will not start
+air cond is spoiled
+the air conditioner only blows warm air
+no cold air from the aircond
+aircond keeps switching off
+the ac makes a loud noise and does not cool
+air con broken since last week
+central air conditioning is down
+aircond rosak
+penghawa dingin tidak berfungsi
+penghawa dingin rosak
+aircond tak sejuk
+aircond tak boleh hidup
+ac rosak
+aircond spoil
+ac not cold so the room is hot
+the a/c is not working
+please repair the air conditioner
+air conditioner shows an error light
+aircond temperature cannot go down
+air-cond off all day
+[AIRCOND_LEAKING]
+the aircond is leaking
+water is dripping from the air conditioner
+aircon is leaking water on the floor
+the ac is dripping on the tables
+water coming out of the ac unit
+air conditioner leaks water
+aircond drips on my seat
+puddle under the aircond
+the ac leaks onto the desks
+there is a bucket under the leaking aircond
+water drops falling from the air con
+air cond leaking badly
+floor is wet because of the ac
+aircond pipe is leaking
+aircond bocor
+air menitis dari aircond
+penghawa dingin bocor
+air keluar dari penghawa dingin
+ac bocor
+aircond menitik atas meja
+lantai basah sebab aircond
+the air conditioning unit is dripping water
+water from the aircond is wetting the computers
+ac leak
+aircond water leak near the plug
+wet floor below the air conditioner
+aircon dripping non stop
+[ROOF_LEAK]
+the roof is leaking
+rain water is coming through the ceiling
+water dripping from the ceiling when it rains
+the ceiling leaks
+roof leak
+shelter leaks when it rains
+there is a puddle because the roof leaks
+rain comes in through the roof
+walkway roof is leaking rain water
+leaking roof makes the floor slippery
+the bus stop shelter is leaking
+water stain and drips from the roof
+the corridor floods because of the roof leak
+ceiling is wet and dripping
+bumbung bocor
+siling bocor
+air hujan masuk dari bumbung
+siling menitis bila hujan
+atap bocor
+bumbung bocor bila hujan lebat
+rain water drips on the stairs from above
+the roof has a leak near the entrance
+rain leaks into the hall
+buckets on the floor to catch rain from the ceiling
+we get wet under the shelter when it rains because it leaks
+water coming down from the ceiling
+[HOT_ROOM]
+the room is too hot
+it is very hot in this class
+the classroom is stuffy
+no air flow in the room
+the lecture hall is really warm
+it feels like an oven in here
+the lab is too warm to study
+cannot focus because the class is so hot
+the study area is hot and humid
+no ventilation in this room
+everyone is sweating in the tutorial room
+the hall is boiling
+windows cannot open and the room is hot
+the library is too hot today
+the room is uncomfortable because of the heat
+bilik terlalu panas
+bilik ini panas sangat
+kelas panas
+dewan kuliah sangat panas
+bilik tutorial berbahang
+tiada pengudaraan dalam bilik
+tak ada angin dalam kelas
+room super hot
+class so hot
+my hostel room is very hot at night
+prayer room is hot and has no air
+the temperature in the office is too high
+stuffy room, hard to breathe
+sweating in the exam hall
+[WATER_COOLER]
+the water cooler is broken
+water dispenser is not working
+no water from the water cooler
+the drinking water machine is broken
+the water dispenser is empty
+water cooler is not cold
+the water filter machine is spoiled
+cannot refill my bottle here
+drinking fountain does not work
+the water cooler is leaking
+water dispenser only gives hot water
+the water machine button is stuck
+drinking water tastes bad from the dispenser
+the water cooler tap is broken
+the coway machine is not working
+no drinking water here
+the refill station is out of order
+mesin air rosak
+mesin air minuman tidak berfungsi
+penapis air rosak
+dispenser air rosak
+tiada air minuman
+mesin air tak sejuk
+water cooler spoil
+water machine has no water
+the water dispenser is dripping
+cooler out of service
+no cold water to drink
+nowhere to fill my water bottle
+[OTHER]
+the wifi is down
+internet is very slow
+the lift is not working
+elevator stuck on level two
+the toilet is dirty
+toilet flush is broken
+no toilet paper
+the light is broken
+lights are flickering
+corridor is too dark at night
+the projector is not working
+microphone has no sound
+i lost my student card
+someone stole my umbrella
+the door is locked
+door handle is broken
+chair is broken
+the table is wobbly
+rubbish bin is full
+there is trash everywhere
+the bus is late
+no parking space
+a car is blocking the road
+stray dog near the cafe
+monkeys took my food
+the food is too expensive
+the printer is out of paper
+power socket does not work
+hello
+test
+thank you
+i like this app
+what time does the library open
+it is raining
+where is my class
+wifi tak laju
+lif rosak
+tandas kotor
+lampu rosak
+pintu rosak
+kerusi patah
+sampah banyak
+bas lambat
+the window glass is cracked
+too noisy to study here
+pothole on the road
+ants in the room
+my laptop is broken
+the computer in the lab is not working
+sink tap is broken in the toilet
+the sign is missing

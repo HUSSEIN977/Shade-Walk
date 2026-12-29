@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shadewalk logo foreground: the shadow band, the walking route and the leaf -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow band sweeping into the lower-left corner -->
+    <path
+        android:fillColor="#FF0B5563"
+        android:pathData="M0,96 C64,92 128,132 200,200 L44,200 C20,200 0,180 0,156 Z" />
+    <!-- Walking route through the shade (dashed line rendered as dots) -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M24,132 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M38,131.8 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M51.6,134.8 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M64.1,141.1 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M75,149.8 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M84.3,160.3 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M92,172 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+    <!-- Leaf at the end of the route -->
+    <path
+        android:fillColor="#FF46A06A"
+        android:pathData="M95,182 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" />
+</vector>

@@ -1,0 +1,23 @@
+276 phrases, 3312 training sentences, 9 classes
+Cross-validation accuracy: 219/276 = 79.3%
+Exam accuracy: 53/56 = 94.6%
+Suggestions shown on exam: 46, of which correct: 45
+
+Per class on exam (correct/total):
+  WALKWAY_SHADE_DAMAGED: 6/6
+  NO_SHADE: 6/6
+  FAN_BROKEN: 5/6
+  AIRCOND_BROKEN: 4/6
+  AIRCOND_LEAKING: 6/6
+  ROOF_LEAK: 6/6
+  HOT_ROOM: 6/6
+  WATER_COOLER: 6/6
+  OTHER: 8/8
+
+Mistakes and unsure answers on exam:
+  'the fna is not working' is FAN_BROKEN, model said AIRCOND_BROKEN (69%)
+  'the air con in the computer lab isn't cold anymore' is AIRCOND_BROKEN, model said OTHER (39%)
+  'ac in the lecture hall broke yesterday' is AIRCOND_BROKEN, model said OTHER (31%)
+  'i cannot find my wallet' is OTHER, model said OTHER (40%)
+
+Model: 4504 terms, 314 KB

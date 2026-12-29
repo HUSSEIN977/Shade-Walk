@@ -1,0 +1,57 @@
+# Exam sentences. The model never trains on these: they only measure how good it is.
+WALKWAY_SHADE_DAMAGED|a section of the walkway roof is missing after last night's storm
+WALKWAY_SHADE_DAMAGED|canopy near the engineering faculty is torn
+WALKWAY_SHADE_DAMAGED|covered walkway got damaged by a branch
+WALKWAY_SHADE_DAMAGED|bumbung laluan ke kolej dah rosak
+WALKWAY_SHADE_DAMAGED|the shelter above the footpath is falling apart
+WALKWAY_SHADE_DAMAGED|walkway rof broken pls fix
+NO_SHADE|there are no trees or roof on the way to the faculty
+NO_SHADE|we need a covered walkway from the bus stop to the library
+NO_SHADE|the sun is burning us on this path, there is no cover
+NO_SHADE|tiada tempat berteduh sepanjang jalan ini
+NO_SHADE|zero shade when walking to KK12
+NO_SHADE|this footpath is completely exposed
+FAN_BROKEN|the fan in the library is not spinning
+FAN_BROKEN|two ceiling fans in DK2 are dead
+FAN_BROKEN|kipas dalam bilik tutorial tak berpusing
+FAN_BROKEN|fan above my seat shakes a lot
+FAN_BROKEN|the fna is not working
+FAN_BROKEN|cant switch on the fan
+AIRCOND_BROKEN|the air con in the computer lab isn't cold anymore
+AIRCOND_BROKEN|ac in the lecture hall broke yesterday
+AIRCOND_BROKEN|aircond dalam makmal tak sejuk langsung
+AIRCOND_BROKEN|airconditioner wont turn on
+AIRCOND_BROKEN|the ac just blows warm air at us
+AIRCOND_BROKEN|penghawa dingin di pejabat rosak
+AIRCOND_LEAKING|the air conditioner is dripping onto my laptop
+AIRCOND_LEAKING|water keeps dropping from the aircon in the meeting room
+AIRCOND_LEAKING|aircond menitis atas lantai
+AIRCOND_LEAKING|ac leaking near the front row
+AIRCOND_LEAKING|there's a pool of water below the aircond
+AIRCOND_LEAKING|aircon lekaing water
+ROOF_LEAK|when it rains water comes through the ceiling of the cafe
+ROOF_LEAK|the roof over the stairs leaks
+ROOF_LEAK|siling perpustakaan bocor
+ROOF_LEAK|rain is dripping inside the corridor from the roof
+ROOF_LEAK|shelter is leaking so everybody gets wet
+ROOF_LEAK|ceiling drip in the hallway during heavy rain
+HOT_ROOM|it's so hot in the tutorial room we can't concentrate
+HOT_ROOM|this classroom feels like a sauna
+HOT_ROOM|bilik kuliah panas gila
+HOT_ROOM|the study room has no ventilation and is stuffy
+HOT_ROOM|the exam hall was extremely warm
+HOT_ROOM|my room is unbearably hot in the afternoon
+WATER_COOLER|the water dispenser on level 3 has no water
+WATER_COOLER|water cooler near the surau is not working
+WATER_COOLER|mesin air di kafe rosak
+WATER_COOLER|can't fill my bottle, the machine is broken
+WATER_COOLER|the drinking fountain is out of order
+WATER_COOLER|water cooler broken again
+OTHER|the wifi in the library keeps disconnecting
+OTHER|the lift in block C is stuck
+OTHER|lampu di koridor tak menyala
+OTHER|someone parked in the wrong place
+OTHER|the toilet door cannot lock
+OTHER|projector screen is torn
+OTHER|good morning everyone
+OTHER|i cannot find my wallet
