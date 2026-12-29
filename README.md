@@ -10,24 +10,43 @@ We built Shadewalk for a group project at Universiti Malaya on SDG 13 (Climate A
 
 Reports stay on the phone that created them. We're still working with the paths and shelters shown on the map, so some routes will differ from what you find on campus.
 
+## Features
+
+- **Now** shows the current heat risk, rain forecast, and nearby places to cool down.
+- **Route and Map** compare the shadier walk with the quickest one. The OpenStreetMap view shows your route and colours open paths based on the estimated heat.
+- **Report** suggests a problem type from your description. You can change the type and priority before submitting. Reports about damaged covers can affect later routes on the same phone.
+- **Settings** has optional heat alerts, a few colour palettes, and light, dark, or automatic mode.
+
 ## Try it on Android
 
 Download `Shadewalk.apk` from [Releases](../../releases). It runs on Android 8.0 or newer. The weather and map tiles need internet access.
 
-## Run it from the source
+## How to open and run
 
-1. Open this folder in Android Studio and let Gradle sync. Install Android SDK 35 if prompted.
-2. Connect a phone with USB debugging or start an emulator.
-3. Select the device and press **Run**.
+You'll need Android Studio, Android SDK Platform 35, and internet access the first time to download the Gradle dependencies. Use a phone or emulator running Android 8.0 or newer.
 
-On Windows you can also build and test from PowerShell.
+1. Clone or unzip the project and choose **File → Open** in Android Studio. Select the folder containing `settings.gradle.kts`.
+2. Let Gradle sync and install any SDK components Android Studio asks for.
+3. Connect a phone with USB debugging enabled or start an emulator in **Device Manager**.
+4. Select the device and press **Run**.
+
+## Build from the command line
+
+Run these commands from the project folder. On Windows, use PowerShell.
 
 ```powershell
 .\gradlew.bat assembleDebug
 .\gradlew.bat testDebugUnitTest
 ```
 
-On macOS or Linux, use `./gradlew` with the same task names. The debug APK goes to `app/build/outputs/apk/debug/app-debug.apk`.
+On macOS or Linux:
+
+```bash
+./gradlew assembleDebug
+./gradlew testDebugUnitTest
+```
+
+`assembleDebug` puts the APK in `app/build/outputs/apk/debug/app-debug.apk`. `testDebugUnitTest` runs the unit tests.
 
 ## A few project notes
 
